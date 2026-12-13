@@ -2,7 +2,7 @@
 
 Sends you a WhatsApp message when [Nucleus](https://nucleus.codes/opportunities/) lists a new campaign or when a listed campaign opens.
 
-It checks Nucleus's public campaign list every 5 minutes on GitHub Actions, so it keeps running when your computer is off.
+It checks Nucleus's public campaign list every 5 minutes on GitHub Actions, so it keeps running when your computer is off. Messages are sent through [Green-API](https://green-api.com) from a **second** WhatsApp number to your **main** number.
 
 ## What the alert looks like
 
@@ -24,25 +24,22 @@ https://nucleus.codes/opportunities/handleslink/
 
 ## Setup
 
-1. **Get your CallMeBot key (on your phone)**
-   - Save **+34 621 34 34 03** in your contacts (any name).
-   - On WhatsApp, send it: `I allow callmebot to send me messages`
-   - It replies with your API key. If no reply comes within 2 minutes, try again after 24 hours.
-   - The free service is for personal use and only messages your own number.
-
-2. **Add two secrets to the GitHub repo**
-   Go to Settings → Secrets and variables → Actions → New repository secret, or run these in Terminal (each one asks you to paste the value):
+1. **Create a free Green-API account** at https://console.green-api.com and create an instance on the free **Developer** plan.
+2. **Link your second WhatsApp number** to the instance: open the instance, show the QR code, then on the phone with the second number open WhatsApp → Settings → Linked devices → Link a device, and scan it. Wait until the instance says it is authorized.
+3. **Copy three values from the instance page:** `apiUrl`, `idInstance` and `apiTokenInstance`.
+4. **Add four secrets to this repo.** Run each line in Terminal and paste the value when asked:
    ```bash
-   gh secret set CALLMEBOT_PHONE      # your WhatsApp number with country code, e.g. +234...
-   gh secret set CALLMEBOT_APIKEY     # the key CallMeBot sent you
+   gh secret set GREENAPI_URL --repo Milliebanned/nucleus-alert          # the apiUrl
+   gh secret set GREENAPI_ID_INSTANCE --repo Milliebanned/nucleus-alert  # the idInstance
+   gh secret set GREENAPI_API_TOKEN --repo Milliebanned/nucleus-alert    # the apiTokenInstance
+   gh secret set GREENAPI_TO --repo Milliebanned/nucleus-alert           # your MAIN number, e.g. +234...
    ```
-
-3. **Send yourself a test message**
-   Actions tab → "Check Nucleus campaigns" → Run workflow → tick "Send a test WhatsApp message" → Run.
-
-From then on it runs by itself.
+5. **Send a test message:** Actions tab → "Check Nucleus campaigns" → Run workflow → tick "Send a test WhatsApp message" → Run.
 
 ## Notes
-- `state.json` stores the campaigns that have already been seen, so you only hear about new ones.
+- `state.json` stores the campaigns already seen, so you only hear about new ones. A campaign whose alert fails to send is retried on the next run.
 - GitHub sometimes runs scheduled jobs a few minutes late, so expect alerts within about 5–15 minutes.
+- The free Developer plan allows messaging up to 3 chats a month; this only uses one (your main number).
+- Green-API is unofficial, so keep the second number for this only.
+- CallMeBot and Twilio are still supported: set `WHATSAPP_PROVIDER` and see `.env.example`.
 - To run it on your own computer instead, copy `.env.example` to `.env`, fill it in, and run `python3 nucleus_alert.py --loop 120`.

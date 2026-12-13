@@ -172,12 +172,36 @@ def send_twilio(text):
             raise RuntimeError(f"Twilio HTTP {resp.status}")
 
 
+def send_greenapi(text):
+    """Green-API: sends from a second WhatsApp number you linked by QR code."""
+    api_url = (setting("GREENAPI_URL") or "https://api.green-api.com").rstrip("/")
+    instance = setting("GREENAPI_ID_INSTANCE")
+    token = setting("GREENAPI_API_TOKEN")
+    to = "".join(ch for ch in setting("GREENAPI_TO") if ch.isdigit())  # your main number
+    if not all([instance, token, to]):
+        raise RuntimeError("Set GREENAPI_ID_INSTANCE, GREENAPI_API_TOKEN and GREENAPI_TO")
+    url = f"{api_url}/waInstance{instance}/sendMessage/{token}"
+    body = json.dumps({"chatId": f"{to}@c.us", "message": text}).encode("utf-8")
+    req = urllib.request.Request(url, data=body, headers={
+        "User-Agent": USER_AGENT, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            reply = json.loads(resp.read().decode("utf-8") or "{}")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"Green-API HTTP {exc.code}: {detail}") from None
+    if not reply.get("idMessage"):
+        raise RuntimeError(f"Green-API did not accept the message: {reply}")
+
+
 def send(text, dry_run=False):
-    provider = setting("WHATSAPP_PROVIDER", "callmebot").lower()
+    provider = setting("WHATSAPP_PROVIDER", "greenapi").lower()
     if dry_run or provider == "print":
         print("----- message -----\n" + text + "\n-------------------")
         return
-    if provider == "callmebot":
+    if provider == "greenapi":
+        send_greenapi(text)
+    elif provider == "callmebot":
         send_callmebot(text)
     elif provider == "twilio":
         send_twilio(text)

@@ -22,9 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      WHATSAPP_PROVIDER: callmebot
-      CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
-      CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+      WHATSAPP_PROVIDER: greenapi
+      GREENAPI_URL: ${{ secrets.GREENAPI_URL }}
+      GREENAPI_ID_INSTANCE: ${{ secrets.GREENAPI_ID_INSTANCE }}
+      GREENAPI_API_TOKEN: ${{ secrets.GREENAPI_API_TOKEN }}
+      GREENAPI_TO: ${{ secrets.GREENAPI_TO }}
     steps:
       - uses: actions/checkout@v4
 
