@@ -1,0 +1,175 @@
+{
+  "last_check": "2026-12-13T12:19:45.168257+00:00",
+  "seen": {
+    "69db904ce07139149f83b426": {
+      "name": "Nucleus Season 1",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a04230c7755bb6068cbba43": {
+      "name": "Quip Network - Quantum Echoes WL",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a0b069b2e5fa5e737eacfbc": {
+      "name": "Sleepagotchi - $120,000 Airdrop",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a2ad7886b529ef7b4c941e5": {
+      "name": "Canopy Network - $100,000 Airdrop",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a2f2393db350266d6ceb071": {
+      "name": "Racerz GTD WL Spots",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a379007d294d36830072f80": {
+      "name": "Nucleus Season 2",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a44d55aa30bbab6d7d8323c": {
+      "name": "ETHRA SHIP - $30,000",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a60b570eacb6b5e9efc9ae5": {
+      "name": "Sleepagotchi  Season 2 - $50,000 Airdrop",
+      "slug": "sleepagotchi",
+      "status": "CLOSED"
+    },
+    "6a67639eef2ff39757d02b5b": {
+      "name": "Beldex - $50,000",
+      "slug": "beldexcoin",
+      "status": "CLOSED"
+    },
+    "6a6a11ed15c1198fda702b4d": {
+      "name": "Iron Allies",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a7639b80343fa66a8f52fa3": {
+      "name": "Genesis Bugz by Unvault",
+      "slug": null,
+      "status": "CLOSED"
+    },
+    "6a84b66f90421e4d1978e74e": {
+      "name": "Nucleus Season 3",
+      "slug": "nucleuscodes-s3",
+      "status": "CLOSED"
+    },
+    "6a8c19a66af47ed8ebbfe4e2": {
+      "name": "Canopy Network - $10,000",
+      "slug": "canopy-network",
+      "status": "CLOSED"
+    },
+    "6a9040cd09e1e8cbb0deb78b": {
+      "name": "Sleepagotchi  Season 3 - $100,000 Airdrop",
+      "slug": "sleepagotchi-s3",
+      "status": "CLOSED"
+    },
+    "6a9f3236a720a83033adcea3": {
+      "name": "Hoodminers",
+      "slug": "hoodminers",
+      "status": "CLOSED"
+    },
+    "6aa830c4005a4abfe048e92e": {
+      "name": "Vangrid - $100K Airdrop",
+      "slug": "vangrid",
+      "status": "CLOSED"
+    },
+    "6aa93494397b0bc0b49f6ccc": {
+      "name": "Agentics Credit - $20,000",
+      "slug": "agenticscredit",
+      "status": "CLOSED"
+    },
+    "6aabd3d4a4e022105c7a71c0": {
+      "name": "Mint - $50,000 Airdrop + WL",
+      "slug": "playonmint",
+      "status": "CLOSED"
+    },
+    "6ab14a6a164e09de1a72a8fb": {
+      "name": "Slippy Club",
+      "slug": "slippyclub",
+      "status": "CLOSED"
+    },
+    "6ab2835860b08b71e1b1991b": {
+      "name": "ZeruAI - $50,000 Airdrop + WL",
+      "slug": "zeruai",
+      "status": "CLOSED"
+    },
+    "6ab2d8bdcb5e884ff26b3dcf": {
+      "name": "CyberThrone",
+      "slug": "cyberthrone",
+      "status": "CLOSED"
+    },
+    "6ab571ea9e1da93af5954994": {
+      "name": "American Fortress - $15,000 in USD",
+      "slug": "american-fortress",
+      "status": "CLOSED"
+    },
+    "6ab6a31d00b83cf44363f830": {
+      "name": "Accretion by MDV",
+      "slug": "accretion",
+      "status": "CLOSED"
+    },
+    "6ab6d66900b83cf44363f99d": {
+      "name": "PTSD",
+      "slug": "ptsd",
+      "status": "CLOSED"
+    },
+    "6ad238c37527f5dfd83052b7": {
+      "name": "Tera Map - Freemint GTD Whitelist",
+      "slug": "tera",
+      "status": "CLOSED"
+    },
+    "6af5eb9565c9ff9cd89d2d88": {
+      "name": "Acurast - $15,000 Stablecoins",
+      "slug": "acurast",
+      "status": "CLOSED"
+    },
+    "6afd83547d2f4309d14576b5": {
+      "name": "MMIX Districts - GTD Whitelist",
+      "slug": "mmix",
+      "status": "OPEN"
+    },
+    "6b057e3e34fc37b0f2bfea96": {
+      "name": "PERPTools - $50,000 in Tokens",
+      "slug": "perptools",
+      "status": "OPEN"
+    },
+    "6b06f4fab95ee70205fe22d0": {
+      "name": "Quip Network - $20,000 USD",
+      "slug": "quipnetwork",
+      "status": "OPEN"
+    },
+    "6b081b3c1a03b7bb63099174": {
+      "name": "CereBree -$70,000 in Tokens",
+      "slug": "cerebree",
+      "status": "OPEN"
+    },
+    "6b0d3adbbec3b5a58ef5dc3c": {
+      "name": "Teneo - $10,000 Stables + $40,000 Aidrop",
+      "slug": "teneo",
+      "status": "OPEN"
+    },
+    "6b0ed53f59d0f5efd81b4461": {
+      "name": "Amadeus - $50,000 in Tokens + WL",
+      "slug": "amadeus",
+      "status": "OPEN"
+    },
+    "6b16fed79729519cca501759": {
+      "name": "Fableborne - 225,000 $POWER Airdrop",
+      "slug": "fableborne",
+      "status": "OPEN"
+    },
+    "6b170f3e9729519cca501763": {
+      "name": "Handles Link",
+      "slug": "handleslink",
+      "status": "OPEN"
+    }
+  }
+}
