@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-13T12:19:45.168257+00:00",
+  "last_check": "2026-12-17T18:39:06.071909+00:00",
   "seen": {
     "69db904ce07139149f83b426": {
       "name": "Nucleus Season 1",
@@ -159,6 +159,11 @@
     "6b0ed53f59d0f5efd81b4461": {
       "name": "Amadeus - $50,000 in Tokens + WL",
       "slug": "amadeus",
+      "status": "OPEN"
+    },
+    "6b1160c7c7cc20c1ac2dbc47": {
+      "name": "Nucleus Season 4",
+      "slug": "nucleus4",
       "status": "OPEN"
     },
     "6b16fed79729519cca501759": {
